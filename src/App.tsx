@@ -9,6 +9,7 @@ import { PromoBannersSection } from "./components/PromoBannersSection";
 import { DownloadSection } from "./components/DownloadSection";
 import { Footer } from "./components/Footer";
 
+// Kyrgyz Ethno Modern Landing Page - Main Application Component
 export default function App() {
   return (
     <div className="min-h-screen bg-white">
